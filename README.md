@@ -1,42 +1,25 @@
-# Extreme-weather-predictor
-## 🌍 Project Overview
-This project demonstrates the use of **Machine Learning (ML)** and **Deep Learning (DL)** techniques to predict extreme weather events (heavy rainfall or heatwaves) using meteorological data. The goal is to build a reproducible pipeline that fetches weather data, preprocesses it, trains models, and evaluates their performance.
----
+# Extreme Weather Predictor
 
-## 🔑 Key Features
-- Fetches 5-day / 3-hour interval weather forecast data from **OpenWeather API**
-- Preprocesses data into a structured format using **Pandas**
-- Defines an **extreme event** as:
-- Rainfall > 20 mm in 3 hours **OR** Temperature > 35°C
-- Builds and compares:
-- A **RandomForestClassifier**  ML approach
-- A simple **Deep Learning MLP model** using **PyTorch**
-- Evaluates model performance with classification metrics (precision, recall, F1-score)
-- Visualizes temperature and rainfall evolution over time
+An exploratory notebook comparing machine-learning and deep-learning approaches
+for identifying heavy-rainfall and heatwave events from weather forecasts.
 
+## Repository layout
 
----
+```text
+notebooks/Extreme_weather_prediction.ipynb  Main analysis and model notebook
+LICENSE                                      Project license
+```
 
+## Running the notebook
 
-## 🛠️ Tech Stack
-- **Python**
-- **Pandas, Numpy, Matplotlib** → Data handling & visualization
-- **scikit-learn** → RandomForest model & metrics
-- **PyTorch** → Deep Learning model (MLP)
-- **Requests** → API calls to OpenWeather
+Open `notebooks/Extreme_weather_prediction.ipynb` in Jupyter or Google Colab.
+The notebook uses the OpenWeather 5-day forecast API and requires an API key;
+create one through [OpenWeather](https://openweathermap.org/forecast5) and
+configure it in the notebook's API request.
 
+The notebook uses Python, pandas, NumPy, Matplotlib, scikit-learn, PyTorch, and
+requests. Install the packages in the environment used to run the notebook.
 
----
-
-
-## 📊 Data Source
-Weather data is collected from the **[OpenWeather 5-day/3-hour forecast API](https://openweathermap.org/forecast5)**.
-
-
-You need to generate a free API key from OpenWeather to run this project.
-
-
----
-
-## 👨‍💻 Author
-- **Hamza AK**
+The notebook defines an extreme event as rainfall above 20 mm in three hours
+or temperature above 35 °C, then compares a random forest classifier with a
+multilayer perceptron.
